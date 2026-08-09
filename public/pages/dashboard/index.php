@@ -1,45 +1,113 @@
-<!-- <?php include '../../components/navbar.php'; ?> -->
+<?php include '../../components/header.php'; ?>
+<?php include '../../components/navbar.php'; ?>
 
 <link rel="stylesheet" href="../../assets/css/pages/dashboard.css">
 
 <main class="dashboard">
 
+    <!-- Welcome Hero -->
     <section class="welcome-hero">
-        <div>
-            <h1>Good morning, Sohan 👋</h1>
-            <p>Prepare smarter for your next exam.</p>
+        <div class="hero-copy">
+            <div class="hero-title">
+                <span class="eyebrow">Student dashboard</span>
+                <h1>Good morning, <span class="user-name">Sohan</span> 👋</h1>
+                <p>Everything you need to stay ahead with your classes, notes, and exam prep — all in one place.</p>
+            </div>  
+            <div class="hero-actions">
+                <button class="btn-primary btn-hero">Start Exam Prep</button>
+                <a class="btn-secondary btn-hero" href="#courses">Browse courses</a>
+            </div>
         </div>
 
-        <button class="btn-primary">Start Exam Prep →</button>
+        <div class="hero-summary">
+            <div class="hero-stat">
+                <span>Weekly progress</span>
+                <strong>68%</strong>
+                <p>You're on track to finish your learning goal this week.</p>
+            </div>
+            <div class="hero-stat">
+                <span>Study streak</span>
+                <strong>6 days</strong>
+                <p>Keep the momentum going with daily revision.</p>
+            </div>
+            <div class="hero-stat">
+                <span>Next session</span>
+                <strong>1h 20m</strong>
+                <p>Database Systems mock exam starts soon.</p>
+            </div>
+        </div>
     </section>
 
-    <section class="courses-section">
+    <!-- Quick Stats -->
+    <section class="stats-row">
+        <div class="stat-card">
+            <span>Active courses</span>
+            <h3>4</h3>
+            <p>Courses you are currently studying.</p>
+        </div>
+        <div class="stat-card">
+            <span>Saved notes</span>
+            <h3>24</h3>
+            <p>Notes ready for revision and exam prep.</p>
+        </div>
+        <div class="stat-card">
+            <span>Completion rate</span>
+            <h3>68%</h3>
+            <p>The average progress across all your courses.</p>
+        </div>
+        <div class="stat-card">
+            <span>Tasks due</span>
+            <h3>3</h3>
+            <p>Upcoming deadlines this week.</p>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses-section" id="courses">
         <div class="section-header">
-            <h2>Your Courses</h2>
-            <a href="#">View all →</a>
+            <div>
+                <h2>Your Courses</h2>
+                <p class="section-copy">All active learning paths with progress and quick access to continue.</p>
+            </div>
+            <a href="#">View all courses →</a>
         </div>
 
         <div class="course-grid">
-
             <div class="course-card">
                 <span class="course-code">SE223</span>
                 <h3>Database Systems</h3>
-                <p>8 Topics · 72% complete</p>
+                <p><span>8</span> Topics • <span class="progress">72</span>% complete</p>
                 <div class="progress">
-                    <div class="progress-fill" style="width:72%"></div>
+                    <div class="progress-fill" style="width: 72%"></div>
                 </div>
             </div>
-
             <div class="course-card">
                 <span class="course-code">SE221</span>
                 <h3>Software Engineering</h3>
-                <p>10 Topics · 58% complete</p>
+                <p><span>10</span> Topics • <span class="progress">58</span>% complete</p>
                 <div class="progress">
-                    <div class="progress-fill" style="width:58%"></div>
+                    <div class="progress-fill" style="width: 58%"></div>
                 </div>
             </div>
-
+            <div class="course-card">
+                <span class="course-code">SE225</span>
+                <h3>Web Engineering</h3>
+                <p><span>7</span> Topics • <span class="progress">34</span>% complete</p>
+                <div class="progress">
+                    <div class="progress-fill" style="width: 34%"></div>
+                </div>
+            </div>
+            <div class="course-card">
+                <span class="course-code">SE227</span>
+                <h3>Data Structures</h3>
+                <p><span>9</span> Topics • <span class="progress">81</span>% complete</p>
+                <div class="progress">
+                    <div class="progress-fill" style="width: 81%"></div>
+                </div>
+            </div>
         </div>
     </section>
 
 </main>
+
+<?php include '../../components/footer.php'; ?>

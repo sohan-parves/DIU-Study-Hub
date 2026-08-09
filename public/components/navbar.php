@@ -8,14 +8,21 @@
 
     <nav class="nav-menu">
         <a class="active" href="/DIU-Study-Hub/public/index.php">Home</a>
-        <a href="/public/pages/courses/index.php">Courses</a>
-        <a href="/public/pages/notes/index.php">Notes</a>
-        <a href="/public/pages/exam-prep/index.php">Exam Prep</a>
-        <a href="/public/pages/community/index.php">Community</a>
+        <a href="/DIU-Study-Hub/public/pages/courses/index.php">Courses</a>
+        <a href="/DIU-Study-Hub/public/pages/notes/index.php">Notes</a>
+        <a href="/DIU-Study-Hub/public/pages/exam-prep/index.php">Exam Prep</a>
+        <a href="/DIU-Study-Hub/public/pages/community/index.php">Community</a>
     </nav>
 
-    <div class="nav-profile">
-        <div class="profile-avatar"></div>
-        <span>Login</span>
+    
+
+    <div class="nav-end">
+        <div class="theme-toggle" id="theme-toggle"></div>
+        <div class="profile">
+            <a href=""><i class="fa-solid fa-user"></i>
+            <span>Login</span></a>
+        </div>
     </div>
 </header>
+
+<script src="../../../public/assets/js/app.js"></script>

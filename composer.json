@@ -1,0 +1,13 @@
+{
+    "name": "diu/study-hub",
+    "description": "DIU Study Hub - Notes, Courses, Quiz and Community platform",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\": "app/"
+        }
+    }
+}

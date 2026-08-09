@@ -1,10 +1,10 @@
 # DIU Study Hub — Student Learning Platform
 
-Frontend এবং Backend একই project folder-এর ভিতরে থাকবে, কিন্তু কাজ আলাদা করে ভাগ করা হয়েছে যাতে দুইজন সহজে parallel এ কাজ করতে পারে।
+Frontend এবং Backend একই project folder-এর ভিতরে থাকবে, কিন্তু কাজ আলাদা করে ভাগ করা হয়েছে যাতে দুইজন সহজে **parallel এ কাজ করতে পারে** এবং GitHub conflict কম হয়।
 
 ---
 
-## Team Work
+## 👥 Team Work
 
 ### 👨‍🎨 Sohan (Frontend)
 
@@ -15,6 +15,8 @@ Frontend এবং Backend একই project folder-এর ভিতরে থ�
 - Light / Dark Theme
 - JavaScript UI
 - Components (Navbar, Sidebar, Cards, Modal)
+- Page Layout
+- User Experience (UX)
 
 ### 👨‍💻 Friend (Backend)
 
@@ -28,10 +30,11 @@ Frontend এবং Backend একই project folder-এর ভিতরে থ�
 - Admin Approval
 - Quiz Logic
 - Notification Logic
+- Database Design
 
 ---
 
-## Main Structure
+# 📁 Main Structure
 
 ```text
 DIU Study Hub — Student Learning Platform/
@@ -47,7 +50,7 @@ DIU Study Hub — Student Learning Platform/
 
 ---
 
-# Frontend (তোমার কাজ)
+# 🎨 Frontend (তোমার কাজ)
 
 সব UI code থাকবে `public/` এর ভিতরে।
 
@@ -61,21 +64,66 @@ public/
 └── pages/
 ```
 
-### CSS কোথায় লিখবে?
+---
 
-- `public/assets/css/app.css` → main styles
-- `public/assets/css/components.css` → reusable components
-- `public/assets/css/responsive.css` → responsive styles
-- `public/assets/css/pages/dashboard.css` → dashboard only
+## 📄 CSS কোথায় লিখবে?
 
-### JS কোথায় লিখবে?
+### `public/assets/css/variables.css`
+
+- Colors
+- Spacing
+- Border Radius
+- Shadows
+- Typography variables
+
+### `public/assets/css/reset.css`
+
+- Browser default style reset
+
+### `public/assets/css/app.css`
+
+- Body
+- Navbar
+- Buttons
+- Typography
+- Global layout
+
+### `public/assets/css/components.css`
+
+- Cards
+- Inputs
+- Modals
+- Toasts
+- Dropdowns
+
+### `public/assets/css/responsive.css`
+
+- Mobile
+- Tablet
+- Desktop responsive code
+
+### Page-specific CSS
+
+- `dashboard.css`
+- `courses.css`
+- `notes.css`
+- `quiz.css`
+- `community.css`
+- `profile.css`
+- `admin.css`
+
+---
+
+## 📄 JS কোথায় লিখবে?
 
 - `public/assets/js/app.js`
 - `public/assets/js/theme.js`
 - `public/assets/js/navigation.js`
 - `public/assets/js/search.js`
 
-### Components কোথায়?
+---
+
+## 🧩 Components কোথায়?
 
 - `public/components/navbar.php`
 - `public/components/sidebar.php`
@@ -83,7 +131,109 @@ public/
 
 ---
 
-# Backend (Friend-এর কাজ)
+# 📄 Frontend Pages
+
+## Public Pages
+
+- `index.php`
+- `login.php`
+- `register.php`
+
+## Student Pages
+
+- `pages/dashboard/index.php`
+- `pages/courses/index.php`
+- `pages/courses/view.php`
+- `pages/notes/index.php`
+- `pages/notes/view.php`
+- `pages/exam-prep/index.php`
+- `pages/quiz/index.php`
+- `pages/community/index.php`
+- `pages/my-notes/index.php`
+- `pages/profile/index.php`
+
+## Admin Pages
+
+- `pages/admin/dashboard.php`
+
+---
+
+# 📝 Frontend Workflow (Step by Step)
+
+### Step 1 — Open Figma
+
+Check:
+
+- Width
+- Height
+- Padding
+- Gap
+- Radius
+- Colors
+
+### Step 2 — Write HTML
+
+```html
+<div class="course-card">
+  <h3>Database Systems</h3>
+</div>
+```
+
+### Step 3 — Write CSS
+
+```css
+.course-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+```
+
+### Step 4 — Responsive
+
+Write inside `responsive.css`.
+
+---
+
+# 🌙 Dark Mode
+
+### variables.css
+
+```css
+:root {
+  --bg: #f8fafc;
+  --text: #0f172a;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --text: #f8fafc;
+}
+```
+
+### theme.js
+
+```js
+document.body.classList.toggle("dark");
+```
+
+---
+
+# 📱 Responsive Breakpoints
+
+```css
+/* Tablet */
+@media (max-width: 992px) {
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+}
+```
+
+---
+
+# ⚙️ Backend (Friend-এর কাজ)
 
 সব backend logic থাকবে `app/` এর ভিতরে।
 
@@ -96,25 +246,50 @@ app/
 └── Helpers/
 ```
 
-### Controller
+---
+
+## 📌 Controller
 
 Request handle করবে।
 
-### Model
-
-Database query করবে।
-
-### Service
-
-Business logic থাকবে।
-
-### Middleware
-
-Login / Admin check করবে।
+- Login
+- Register
+- Courses
+- Notes
+- Quiz
 
 ---
 
-# API
+## 📌 Model
+
+Database query করবে।
+
+- User
+- Course
+- Note
+- Quiz
+
+---
+
+## 📌 Service
+
+Business logic থাকবে।
+
+- Password hash
+- File upload
+- Note approval
+- Quiz result
+
+---
+
+## 📌 Middleware
+
+- Login check
+- Admin permission check
+
+---
+
+# 🔌 API
 
 Frontend কখনও সরাসরি database এ যাবে না।
 
@@ -127,7 +302,7 @@ api/
 └── community/
 ```
 
-Example:
+### Example
 
 - `api/auth/login.php`
 - `api/courses/list.php`
@@ -135,7 +310,7 @@ Example:
 
 ---
 
-# Database
+# 🗄️ Database
 
 ```text
 database/
@@ -148,7 +323,7 @@ database/
 
 ---
 
-# Storage
+# 📂 Storage
 
 Uploaded files এখানে থাকবে:
 
@@ -157,11 +332,113 @@ storage/uploads/notes/
 storage/uploads/profiles/
 ```
 
-⚠️ GitHub এ upload করবে না।
+⚠️ **GitHub এ upload করবে না।**
 
 ---
 
-# Daily Workflow
+# 🔄 Request Flow
+
+```text
+Browser
+   ↓
+API
+   ↓
+Controller
+   ↓
+Service
+   ↓
+Model
+   ↓
+Database
+   ↓
+JSON Response
+```
+
+---
+
+# 🔗 Integration Rule
+
+Frontend এ শুরুতে **dummy data** ব্যবহার করো।
+
+```js
+const courses = [{ code: "SE221", title: "Software Engineering" }];
+```
+
+Backend ready হলে API connect করবে।
+
+### API Example
+
+```js
+fetch("/api/courses/list.php")
+  .then((res) => res.json())
+  .then((data) => console.log(data));
+```
+
+---
+
+# 💻 VS Code
+
+Open this folder:
+
+```text
+DIU Study Hub — Student Learning Platform
+```
+
+### Recommended Extensions
+
+- Prettier
+- PHP Intelephense
+- Live Server (optional)
+- Error Lens
+
+---
+
+# 🚀 First Milestone
+
+## Frontend
+
+- Navbar
+- Sidebar
+- Dashboard
+- Courses
+- Notes
+- Dark mode
+
+## Backend
+
+- Login API
+- Register API
+- Course API
+- Notes API
+- Upload API
+
+---
+
+# 📅 First 7 Days Plan
+
+## Frontend
+
+- Day 1: Variables + Navbar
+- Day 2: Dashboard Hero
+- Day 3: Course Cards
+- Day 4: Notes Section
+- Day 5: Mobile Responsive
+- Day 6: Dark Mode
+- Day 7: Full Dashboard Polish
+
+## Backend
+
+- Day 1: Database Connection
+- Day 2: Users Table
+- Day 3: Login API
+- Day 4: Register API
+- Day 5: Course API
+- Day 6: Notes API
+- Day 7: Upload API
+
+---
+
+# 🔀 Daily Workflow
 
 ## Frontend
 
@@ -185,78 +462,25 @@ git push
 
 ---
 
-# Integration Rule
+# ❌ Important Rule
 
-Frontend এ dummy data ব্যবহার করো।
+## তুমি touch করবে না
 
-Example:
+- `app/`
+- `api/`
+- `config/`
+- `database/`
 
-```js
-const courses = [
-  { code: "SE221", title: "Software Engineering" }
-];
-```
+## Friend touch করবে না
 
-Backend ready হলে API connect করবে।
-
----
-
-# VS Code
-
-Open this folder:
-
-```text
-DIU Study Hub — Student Learning Platform
-```
-
-Extensions:
-
-- Prettier
-- PHP Intelephense
-- Live Server (optional)
+- `public/assets/css/`
+- `public/assets/js/`
+- `public/components/`
+- `public/pages/`
 
 ---
 
-# First Milestone
-
-## Frontend
-
-- Navbar
-- Sidebar
-- Dashboard
-- Courses
-- Notes
-- Dark mode
-
-## Backend
-
-- Login API
-- Register API
-- Course API
-- Notes API
-- Upload API
-
----
-
-# Important Rule
-
-### তুমি touch করবে না
-
-- app/
-- api/
-- config/
-- database/
-
-### Friend touch করবে না
-
-- public/assets/css/
-- public/assets/js/
-- public/components/
-- public/pages/
-
----
-
-# Start Project
+# ▶️ Start Project
 
 ## Frontend
 
@@ -270,4 +494,29 @@ Project root এ কাজ করবে।
 
 ---
 
-Good luck 🚀
+# 🎯 Final Goal
+
+Build a clean, responsive, and maintainable **DIU Study Hub** where:
+
+- Students can browse courses
+- Read notes
+- Upload personal notes
+- Take quizzes
+- Prepare for exams
+- Join community discussions
+- Receive notifications
+- Admin can review and publish notes
+
+---
+
+# 📌 Reminder for Beginners
+
+- আগে **UI complete করো**
+- তারপর **API connect করো**
+- ছোট ছোট commit দাও
+- প্রতিদিন GitHub এ push করো
+- একে অপরের folder এ unnecessary change করো না
+
+---
+
+## 🚀 Good luck, Team DIU Study Hub!

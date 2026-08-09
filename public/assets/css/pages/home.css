@@ -67,7 +67,7 @@
 }
 
 .btn-secondary {
-  background: white;
+  background: var(--surface);
   color: var(--text);
   border: 1px solid var(--border);
 }
@@ -77,11 +77,11 @@
 }
 
 .hero-card {
-  background: white;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   padding: 28px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--card-shadow);
   display: grid;
   gap: 24px;
 }
@@ -149,11 +149,11 @@
 
 .feature-card,
 .step-card {
-  background: white;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   padding: 24px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--card-shadow);
 }
 
 .feature-card h3,
@@ -194,7 +194,7 @@
 }
 
 .home-footer-links div {
-  background: white;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   padding: 24px;

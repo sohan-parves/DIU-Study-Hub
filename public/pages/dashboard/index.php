@@ -108,6 +108,103 @@
         </div>
     </section>
 
+    <!-- Study & Prep -->
+    <section class="study-sections">
+        <div class="notes-card">
+            <div class="section-header">
+                <h3>Recent Notes</h3>
+                <a href="#">See all</a>
+            </div>
+            <div class="note-item">
+                <div class="note-icon"></div>
+                <div>
+                    <h4>Normalization — Complete Notes</h4>
+                    <p>SE223 • 12 pages</p>
+                </div>
+            </div>
+            <div class="note-item">
+                <div class="note-icon"></div>
+                <div>
+                    <h4>ER Diagram Quick Revision</h4>
+                    <p>SE223 • 6 pages</p>
+                </div>
+            </div>
+            <div class="note-item">
+                <div class="note-icon"></div>
+                <div>
+                    <h4>Software Testing Cheat Sheet</h4>
+                    <p>SE221 • 4 pages</p>
+                </div>
+            </div>
+            <div class="note-item">
+                <div class="note-icon"></div>
+                <div>
+                    <h4>PHP Form Validation</h4>
+                    <p>SE225 • 8 pages</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="section-header">
+                <h3>Exam Prep</h3>
+                <a href="#">Start mock test</a>
+            </div>
+            <p class="muted">Focus on the next study session and high-priority topics.</p>
+            <div class="exam-item">
+                <span>Normalization</span>
+                <span class="tag high">High priority</span>
+            </div>
+            <div class="exam-item">
+                <span>SQL Joins</span>
+                <span class="tag high">High priority</span>
+            </div>
+            <div class="exam-item">
+                <span>Subqueries</span>
+                <span class="tag practice">Practice</span>
+            </div>
+            <div class="exam-item">
+                <span>ER Model</span>
+                <span class="tag review">Review</span>
+            </div>
+            <button class="btn-secondary btn-light">Continue: 20-question mock test →</button>
+        </div>
+    </section>
+
+    <!-- Updates -->
+    <section class="update-board">
+        <div class="section-header">
+            <h3>Study updates</h3>
+            <a href="#">View timeline</a>
+        </div>
+        <div class="update-list">
+            <div class="update-card">
+                <span class="update-badge">New</span>
+                <div>
+                    <h4>Course note uploaded</h4>
+                    <p>New notes added for Database Systems. Check your library now.</p>
+                </div>
+                <span class="update-time">2h ago</span>
+            </div>
+            <div class="update-card">
+                <span class="update-badge review">Review</span>
+                <div>
+                    <h4>Mock test feedback</h4>
+                    <p>Your last Software Engineering mock test is ready for review.</p>
+                </div>
+                <span class="update-time">5h ago</span>
+            </div>
+            <div class="update-card">
+                <span class="update-badge tasks">Due</span>
+                <div>
+                    <h4>Assignment deadline</h4>
+                    <p>Web Engineering assignment due tomorrow at 11:59 PM.</p>
+                </div>
+                <span class="update-time">1d ago</span>
+            </div>
+        </div>
+    </section>
+
 </main>
 
 <?php include '../../components/footer.php'; ?>
